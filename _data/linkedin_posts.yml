@@ -4,6 +4,27 @@
 #   topic: "Post title or topic"
 #   url: "https://www.linkedin.com/feed/update/urn:li:activity:..."
 
+
+- date: "2026-12-14"
+  topic: "Neural network vs LLM"
+  url: "https://www.linkedin.com/posts/kiranukamath_google-maps-knew-silk-board-would-jam-by-share-7529904762842980354-QCXi/"
+
+- date: "2026-12-07"
+  topic: "How Google Maps work"
+  url: "https://www.linkedin.com/posts/kiranukamath_google-maps-knew-silk-board-would-jam-by-share-7529904762842980354-QCXi"
+
+- date: "2026-12-02"
+  topic: "consent manager framework"
+  url: "https://www.linkedin.com/posts/kiranukamath_dpdp-consentmanagement-share-7528833991978672128-inDq"
+
+- date: "2026-11-23"
+  topic: "How compression works"
+  url: "https://www.linkedin.com/posts/kiranukamath_every-tutorial-says-huffman-coding-is-why-share-7529468860681592833-e2dw"
+  
+- date: "2026-11-17"
+  topic: "How Chit funds work in India"
+  url: "https://lnkd.in/p/d9U5_ziF"
+
 - date: "2026-11-11"
   topic: "MySQL - Skip locked with Read Committed"
   url: "https://lnkd.in/p/d2qutCRj"
